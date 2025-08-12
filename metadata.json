@@ -1,0 +1,5 @@
+{
+  "name": "Tractores Agrícolas John Deere",
+  "description": "A modern web application showcasing John Deere's agricultural tractors, categorized by size and power. Built with React and Tailwind CSS, this page replicates the official product showcase.",
+  "requestFramePermissions": []
+}
